@@ -1,73 +1,24 @@
-<h2 align="left">Hi 👋! I'm GamerxD</h2>
+<img src="./assets/hero.gif" width="100%" alt="GamerxD, full-stack developer. Loose code characters fly together into a 3D cartoon coder with headphones and glowing glasses, who nods, looks around and spins.">
 
-<p align="left">
-  <b>Java Developer • Minecraft Mods, Cloud & Cyber Security Enthusiast</b>
+I started by writing Minecraft mods in Java. Now I build full products, from the UI down to the database and the model, usually against a hackathon clock.
+
+## Things I've built
+
+<p align="center">
+  <a href="https://github.com/GamerxD01/Dawa-Daam"><img src="./assets/dawadaam.gif" width="410" alt="DawaDaam: your prescription at the Jan Aushadhi generic price"></a>
+  <a href="https://github.com/GamerxD01/MUDRA_TRACE"><img src="./assets/mudra-trace.gif" width="410" alt="MUDRA_TRACE: follows money from a crypto wallet to where it cashed out"></a>
+  <a href="https://github.com/GamerxD01/sardi-saathi"><img src="./assets/sardi-saathi.gif" width="410" alt="Sardi Saathi: phones Delhi in Hindi on cold nights"></a>
+  <a href="https://github.com/GamerxD01/morrow-the-last-clock"><img src="./assets/morrow.gif" width="410" alt="MORROW: a souls-like about the resignation letter you never sent"></a>
+  <a href="https://github.com/GamerxD01/BrightLoop"><img src="./assets/brightloop.gif" width="410" alt="BrightLoop: subscription billing that cannot bill you twice"></a>
+  <a href="https://github.com/GamerxD01/voiceproof"><img src="./assets/voiceproof.gif" width="410" alt="VoiceProof: tells a real voice from an AI clone"></a>
 </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=800&color=00D1FF&width=600&lines=Java+Developer;Minecraft+Mods+%26+Custom+Tools;Cloud+Computing+Learner;Cyber+Security+Enthusiast)](https://git.io/typing-svg)
+**Try them:** [DawaDaam](https://gamerxd01.github.io/Dawa-Daam/), [MUDRA_TRACE](https://www.mudratrace.online/), [Sardi Saathi](https://main.d3gengjvsht01z.amplifyapp.com), [play MORROW](https://morrow-after-hours.vercel.app).
 
-<img align="right" height="170" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzNhY2cwcGI4Z3M3YmgxbGdpNWJuMGw0bzQ0bjI2eGx4dTYzdWQ1cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mcsPU3SkKrYDdW3aAU/giphy.gif" alt="coding gif" />
+## What I build with
 
----
+<img src="./assets/skills.gif" width="100%" alt="A turning globe of tool names. Java, TypeScript, React, Python, FastAPI, PostgreSQL, Supabase, Gemma 4 and AWS, each with what I used it for.">
 
-### 🚀 About Me
+## My year in commits
 
-- 🔭 I’m currently working on **RoadReadyEV – One solution for EV based vehicles**
-- 🌱 I’m currently learning **Java, Cloud Computing & Cyber Security**
-- 👯 I’m looking to collaborate on **RoadReadyEV** & **Java-based projects**
-- 🤝 I’m looking for help with **advanced Java & scalable backend systems**
-- 💬 Ask me about **Cyber Security | Cloud Computing | Java | Minecraft Mods**
-- 📫 How to reach me: **Not Yet**
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gamerxd01&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="160" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gamerxd01&layout=compact&langs_count=6&theme=dracula&hide_border=false" height="160" alt="languages graph" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=gamerxd01&theme=dracula&hide_border=false" height="160" alt="streak graph" />
-</div>
-
----
-
-### 🧰 Languages & Tools
-
-<div align="left">
-  <!-- Core -->
-  <img src="https://skillicons.dev/icons?i=java,spring,python,c,js,ts" height="40" alt="core stack" />
-  <br/>
-  <!-- Web & Frontend -->
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs" height="40" alt="web stack" />
-  <br/>
-  <!-- Databases -->
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" height="40" alt="databases" />
-  <br/>
-  <!-- Cloud & DevOps -->
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,firebase,git,github,linux" height="40" alt="cloud & devops" />
-  <br/>
-  <!-- Mobile & UI -->
-  <img src="https://skillicons.dev/icons?i=androidstudio,flutter,figma" height="40" alt="mobile & ui" />
-</div>
-
----
-
-### 🤝 Connect with Me
-
-<div align="left">
-  <a href="https://github.com/gamerxd01" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://discord.gg/gamerxd01" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</div>
-
-
----
+<img src="./assets/contributions.svg" width="100%" alt="My contributions over the last year as a 3D field of digits, one column per day">
